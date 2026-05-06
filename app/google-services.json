@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "897843863241",
+    "project_id": "chatcode-9b67f",
+    "storage_bucket": "chatcode-9b67f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897843863241:android:4e03fe119670a23465b718",
+        "android_client_info": {
+          "package_name": "com.example.chatcode"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALDfQhLY-X0j5_p1vDAWMLs59L9ffOVms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

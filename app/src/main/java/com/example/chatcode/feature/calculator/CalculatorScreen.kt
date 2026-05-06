@@ -23,13 +23,12 @@ fun CalculatorScreen(
     viewModel: CalculatorViewModel,
     navController: NavHostController
 ) {
-    // Access the uiState directly - NO 'by remember' needed
     val state = viewModel.uiState
 
     // Navigate to chat when unlocked
     LaunchedEffect(state.isUnlocked) {
         if (state.isUnlocked) {
-            navController.navigate(NavRoutes.CHAT) {
+            navController.navigate(NavRoutes.AUTH) {
                 popUpTo(NavRoutes.CALCULATOR) { inclusive = false }
             }
             viewModel.resetUnlock()
